@@ -1,3 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
 .hidden {
-    display: none;
+    display: none !important;
+}
+
+.header {
+    background: radial-gradient(ellipse 75% 95% at 15% 85%, #0008ff99, #e6adbaa6);
+    padding: 1.5rem 0.5rem 0.36rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    justify-self: center;
+    padding: 1rem;
+    color: white;
+    text-decoration: underline overline white; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.add-books {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 25px;
+    padding: 25px;
+    place-items: center;
+}
+
+#library-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 24px;
+}
+
+#library-container > div {
+    background: rgb(random(128, 255), random(0, 255), random(0, 128));;
+    border: 1px solid #eee;
+    border-radius: 3%;
+    padding: 16px;
+    min-height: 100px;
+    box-shadow: 3px 2px3px 4px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#bookForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 260px;
+    background: #f9f9f9;
+    border: 1px solid #ccd;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin: 16px 0;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 5;
+}
+
+#bookForm input, 
+#bookForm textarea {
+    width:100%;
+    padding:8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#bookForm label,
+#bookForm .checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#bookForm button {
+    align-self: flex-end;
+    padding: 8px 16px;
 }

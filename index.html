@@ -8,13 +8,28 @@
     <title>Document</title>
 </head>
 <body>
-    <button class="buttons" id="addBookBtn">Add Book</button>
-    <form id="bookForm" class="hidden">
-        <input type="text" name="title" placeholder="Title">
-        <input type="text" name="author" placeholder="Author">
-        <input type="number" name="pages" placeholder="Pages">
-        <input type="checkbox" name="read"> Read
-        <button class="buttons" type="submit">+</button>
+    <div class="container">
+        <div class="header">
+            <h1>TOP Library</h1>
+            <button class="buttons" id="addBookBtn">Add Book</button>            
+        </div>
+        <div class="add-books">
+            <form id="bookForm" class="hidden modal-backdrop">
+                <input type="text" name="title" placeholder="Title" required>
+                <input type="text" name="author" placeholder="Author" required>
+                <input type="number" name="pages" placeholder="Pages">
+                <label>
+                    Read: <input type="checkbox" name="read">
+                </label>
+                <label for="comments" class="hidden">
+                    <textarea name="comments" placeholder="Comments" class="hidden"></textarea>
+                </label>                
+                
+                <button class="buttons" type="submit">+</button>
         </form>
+        </div>        
+        
+    </div>
+    <div id="library-container"></div>
 </body>
 </html>
