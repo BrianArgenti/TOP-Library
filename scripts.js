@@ -35,6 +35,17 @@ function displayLibrary() {
             bookDiv.appendChild(commentEl);
         }
 
+        if (!book.read) {
+            const markReadBtn = document.createElement('button');
+            markReadBtn.textContent = 'Mark as Read';
+            markReadBtn.type = 'button';
+            markReadBtn.addEventListener('click', () => {
+                book.read = true;
+                displayLibrary();
+            });
+            bookDiv.appendChild(markReadBtn);
+        }
+
         const deleteBtn = document.createElement('button');
         deleteBtn.textContent = 'Delete';
         deleteBtn.type = 'button';
@@ -67,6 +78,8 @@ bookForm.addEventListener('submit', (e) => {
     addBookToLibrary(newBook);
     displayLibrary();
     bookForm.reset();
+    bookForm.comments.classList.add('hidden');
+    bookForm.classList.toggle('hidden');
 });
 
 const readCheckbox = bookForm.read;
