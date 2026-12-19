@@ -55,6 +55,7 @@
     flex-direction: column;
     gap: 12px;
     width: 260px;
+    height: fit-content;
     background: #f9f9f9;
     border: 1px solid #ccd;
     border-radius: 8px;
